@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Why We Chose Supabase Over Firebase — Ausgreek Developments</title>
+  <meta name="description" content="Supabase vs Firebase: why we switched to Postgres + RLS for our client projects." />
+  <link rel="canonical" href="https://ausgreek-developments.netlify.app/blog/posts/supabase-vs-firebase.html" />
+  <meta property="og:title" content="Why We Chose Supabase Over Firebase — Ausgreek Developments" />
+  <meta property="og:description" content="Supabase vs Firebase: why we switched to Postgres + RLS." />
+  <meta property="og:type" content="article" />
+  <meta property="og:url" content="https://ausgreek-developments.netlify.app/blog/posts/supabase-vs-firebase.html" />
+  <meta property="og:image" content="https://ausgreek-developments.netlify.app/assets/og-image.jpg" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Why We Chose Supabase Over Firebase — Ausgreek Developments" />
+  <meta name="twitter:description" content="Supabase vs Firebase: why we switched to Postgres + RLS." />
+  <meta name="twitter:image" content="https://ausgreek-developments.netlify.app/assets/og-image.jpg" />
+  <script type="application/ld+json">
+  {"@context":"https://schema.org","@type":"BlogPosting","headline":"Why we chose Supabase over Firebase","publisher":{"@type":"Organization","name":"Ausgreek Developments","logo":{"@type":"ImageObject","url":"https://ausgreek-developments.netlify.app/assets/og-image.jpg"}},"author":{"@type":"Organization","name":"Ausgreek Developments"},"url":"https://ausgreek-developments.netlify.app/blog/posts/supabase-vs-firebase.html","datePublished":"2026-11-23","image":"https://ausgreek-developments.netlify.app/assets/og-image.jpg"}
+  </script>
+  <script type="application/ld+json">
+  {"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://ausgreek-developments.netlify.app/"},{"@type":"ListItem","position":2,"name":"Blog","item":"https://ausgreek-developments.netlify.app/blog/"},{"@type":"ListItem","position":3,"name":"Why we chose Supabase over Firebase","item":"https://ausgreek-developments.netlify.app/blog/posts/supabase-vs-firebase.html"}]}
+  </script>
+  <link rel="icon" href="../../assets/icon.svg" type="image/svg+xml" />
+  <link rel="icon" type="image/png" sizes="32x32" href="../../assets/icon-32.png" />
+  <link rel="apple-touch-icon" href="../../assets/apple-touch-icon.png" />
+  <link rel="stylesheet" href="../../css/style.css" />
+  <style>.post{max-width:780px;margin:48px auto;padding:0 24px;line-height:1.7;color:#475569} .post h1{color:#0f172a} .meta{color:#94a3b8;font-size:13px}</style>
+</head>
+<body>
+  <div class="scroll-progress" id="scrollProgress"></div>
+  <a href="#main" class="skip-link">Skip to content</a>
+  <header class="navbar"><div class="container nav-container"><a href="/" class="logo"><span class="logo-mark">AD</span><span class="logo-text">Ausgreek<span>Developments</span></span></a></div></header>
+  <div class="reading-progress" id="readingProgress"></div>
+  <article class="post" id="main">
+    <p class="meta">Nov 2026 • 6 min • Engineering</p>
+    <h1>Why we chose Supabase over Firebase</h1>
+    <p>Firebase is great for prototypes. But when clients need real databases, row-level security, and SQL — Supabase wins. Here's why we switched.</p>
+    <h2>The problem with Firebase</h2>
+    <ul>
+      <li><strong>NoSQL only:</strong> Firestore's document model gets messy with relational data.</li>
+      <li><strong>Vendor lock-in:</strong> proprietary SDK, hard to migrate.</li>
+      <li><strong>Pricing surprises:</strong> read/write costs scale unpredictably.</li>
+      <li><strong>Limited querying:</strong> no JOINs, no aggregations, no SQL.</li>
+    </ul>
+    <h2>Why Supabase</h2>
+    <ul>
+      <li><strong>Postgres:</strong> real SQL, JOINs, views, functions, triggers.</li>
+      <li><strong>Row-Level Security:</strong> policies at the database level, not app level.</li>
+      <li><strong>Open source:</strong> self-hostable, no vendor lock-in.</li>
+      <li><strong>Predictable pricing:</strong> pay for compute, not reads/writes.</li>
+      <li><strong>Real-time:</strong> built-in subscriptions via Postgres changes.</li>
+      <li><strong>Auth + Storage:</strong> built-in, with RLS integration.</li>
+    </ul>
+    <h2>When Firebase still makes sense</h2>
+    <p>Small prototypes, mobile-first apps with simple data, or when you need offline sync out of the box (Firestore's offline persistence is excellent).</p>
+    <h2>Our default stack</h2>
+    <p>For new projects: <strong>Supabase + Netlify + React/Next.js</strong>. Postgres for data, Netlify for hosting/functions, modern frontend. Predictable, scalable, ownable.</p>
+    <p><a href="/blog/">← Back to blog</a> | <a href="/#contact">Talk to us →</a></p>
+  </article>
+  <div id="comments" style="max-width:780px;margin:0 auto 48px;padding:0 24px">
+    <h2 style="font-family:'Space Grotesk',sans-serif;font-size:20px;margin-bottom:12px">Comments</h2>
+    <script src="https://giscus.app/client.js" data-repo="ausgreekdev-cpu/ausgreek-developments" data-repo-id="R_kgDOUJ6wdA" data-category="General" data-category-id="DIC_kwDOUJ6wdM4DLG4w" data-mapping="pathname" data-strict="0" data-reactions-enabled="1" data-emit-metadata="0" data-input-position="top" data-theme="preferred_color_scheme" data-lang="en" crossorigin="anonymous" async></script>
+  </div>
+  <p style="text-align:center;font-size:12px;color:#94a3b8;padding:16px 0;margin:0">© Ausgreek Developments · <a href="../../privacy.html" style="color:#64748b">Privacy</a> · <a href="../../terms.html" style="color:#64748b">Terms</a></p>
+  <button class="back-to-top" id="backToTop" aria-label="Back to top">↑</button>
+  <div class="offline-banner" id="offlineBanner">You're offline — some features may be unavailable</div>
+  <script src="../../js/main.js"></script>
+</body>
+</html>
